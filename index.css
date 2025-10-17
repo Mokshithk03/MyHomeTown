@@ -1,0 +1,105 @@
+
+body {
+    margin: 0px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#hero-section {
+    
+    width: 100%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("./images/mangalore.jpg");
+    background-size: cover;
+    color: #ffffff;
+    text-shadow: 0px 0px 2px black;
+    flex-wrap: wrap;
+}
+#hero-title {
+    margin:0;
+    background: #328a8a;
+    padding: 3px 12px;
+    border-radius:5px;
+    border: none;
+}
+#hero-subtitle {
+    width: 800px;
+    margin:10px 0 0 0;
+    background: #164141;
+
+    padding: 3px 8px;
+    border-radius:6px;
+    border:none;
+}
+
+#activity-section {
+    height: 450px;
+    margin:0;
+    background: #e3e9f9;
+    display: flex;
+    flex-direction: column;
+}
+
+#card-section {
+    display: flex;
+}
+.activity-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 600px;
+    padding: 20px;
+    
+}
+.actCard-title {
+    height: 30px;
+    margin: 20px 0 15px 0;
+}
+.actCard-detail {
+    height: 400px;
+    margin: 0px;
+}
+
+.act-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+#guide-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    background: #eceef4;
+}
+
+.guide-card {
+    width: 400px;
+    background: #a7a7dd;
+    border-bottom:20px solid #878feb ;
+    border-radius: 6px;
+    display: flex;
+    padding: 20px;
+}
+.guide-info {
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    margin: 0 0 0 20px;
+    
+}
+
+#card-img {
+    width: 150px;
+    border-radius: 6px;
+}
+
+.card-detail {
+    text-wrap:wrap;
+}
+
+
